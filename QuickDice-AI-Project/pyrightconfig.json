@@ -1,0 +1,9 @@
+{
+  "include": ["src", "scripts", "tests"],
+  "exclude": ["**/__pycache__", ".work-tmp", ".claude", "agent-harness", "docs", "Sample-Invoices", "scripts/_archive"],
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": ["src", "scripts"],
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows"
+}

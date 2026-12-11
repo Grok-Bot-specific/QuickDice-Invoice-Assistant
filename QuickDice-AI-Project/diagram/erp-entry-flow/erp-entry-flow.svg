@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1932">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e2e8f0" stroke-width="0.5"/></pattern>
+<marker id="ar" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/></marker>
+<marker id="acy" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#0891b2"/></marker>
+<marker id="agr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#059669"/></marker>
+<marker id="ared" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#e11d48"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<style>text{font-family:'JetBrains Mono','Noto Sans SC','Microsoft YaHei',sans-serif;}</style>
+<text x="40" y="46" font-size="16" font-weight="700" fill="#0f172a">QuickDice 自动录票 · 主流程与分支</text>
+<text x="40" y="66" font-size="9" fill="#64748b">主线 34 个操作步骤 · 红框为分支流程 · 绿色虚线标出处理后回到主线哪一步</text>
+<path d="M 205.0 132 L 205.0 146" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 182 L 205.0 196" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 232 L 205.0 246" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 282 L 205.0 296" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 332 L 205.0 346" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 382 L 205.0 396" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 432 L 205.0 446" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 482 L 205.0 496" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 532 L 205.0 546" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 582 L 205.0 596" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 632 L 205.0 646" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 682 L 205.0 696" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 732 L 205.0 746" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 782 L 205.0 796" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 832 L 205.0 846" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 882 L 205.0 896" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 932 L 205.0 946" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 982 L 205.0 996" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1032 L 205.0 1046" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1082 L 205.0 1096" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1132 L 205.0 1146" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1182 L 205.0 1196" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1232 L 205.0 1246" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1282 L 205.0 1296" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1332 L 205.0 1346" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1382 L 205.0 1396" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1432 L 205.0 1446" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1482 L 205.0 1496" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1532 L 205.0 1546" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1582 L 205.0 1596" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1632 L 205.0 1646" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1682 L 205.0 1696" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<path d="M 205.0 1732 L 205.0 1746" fill="none" stroke="#0891b2" stroke-width="1.2" marker-end="url(#acy)"/>
+<rect x="412" y="312" width="456" height="152" rx="10" fill="none" stroke="#e11d48" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="856" y="308" font-size="8" fill="#e11d48" text-anchor="end">属于分支流程</text>
+<rect x="420" y="320" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="320" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="342" font-size="9.5" fill="#0f172a" text-anchor="middle">Microsoft .NET Framework 异常框（加载超时）</text>
+<rect x="420" y="364" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="364" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="386" font-size="9.5" fill="#0f172a" text-anchor="middle">点「继续」收掉异常框 —— 绝不点「退出」</text>
+<path d="M 640.0 354 L 640.0 364" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<rect x="420" y="408" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="408" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="430" font-size="9.5" fill="#0f172a" text-anchor="middle">点 Back 关单，重新点 Add New</text>
+<path d="M 640.0 398 L 640.0 408" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<path d="M 420 442 L 390 442 L 390 272.0 L 370 272.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<path d="M 370 355 L 372 355 L 372 327 L 420 327" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<rect x="420" y="474" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="474" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="496" font-size="9.5" fill="#0f172a" text-anchor="middle">DBNull 异常框 → 点「确定」，记 warn</text>
+<path d="M 370 414.0 L 372 414.0 L 372 491 L 420 491" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 420 508 L 390 508 L 390 472.0 L 370 472.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<rect x="420" y="572" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="572" width="440" height="34" rx="6" fill="rgba(217,119,6,0.08)" stroke="#d97706" stroke-width="1.2"/>
+<text x="640.0" y="594" font-size="9.5" fill="#0f172a" text-anchor="middle">VAT 命中多条 → 取字段最全的</text>
+<path d="M 370 607 L 372 607 L 372 579 L 420 579" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 420 606 L 390 606 L 390 672.0 L 370 672.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<rect x="412" y="618" width="456" height="196" rx="10" fill="none" stroke="#e11d48" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="856" y="614" font-size="8" fill="#e11d48" text-anchor="end">属于分支流程</text>
+<rect x="420" y="626" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="626" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="648" font-size="9.5" fill="#0f172a" text-anchor="middle">三份台账都没命中 → 判定新供应商</text>
+<rect x="420" y="670" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="670" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="692" font-size="9.5" fill="#0f172a" text-anchor="middle">点 + 图标（794,110）开空白 Ledger 窗</text>
+<path d="M 640.0 660 L 640.0 670" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<rect x="420" y="714" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="714" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="736" font-size="9.5" fill="#0f172a" text-anchor="middle">按票面填：名称/阿语名/VAT/Other ID/地址/邮编</text>
+<path d="M 640.0 704 L 640.0 714" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<rect x="420" y="758" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="758" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="780" font-size="9.5" fill="#0f172a" text-anchor="middle">Save 建档 → 追加一行到 Suppliers.xlsx</text>
+<path d="M 640.0 748 L 640.0 758" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<path d="M 420 792 L 382 792 L 382 672.0 L 370 672.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<path d="M 370 661 L 372 661 L 372 633 L 420 633" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<rect x="420" y="1046" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1046" width="440" height="34" rx="6" fill="rgba(100,116,139,0.10)" stroke="#64748b" stroke-width="1.2"/>
+<text x="640.0" y="1068" font-size="9.5" fill="#0f172a" text-anchor="middle">SlNo 重复 → 照常上传，靠行数兜底</text>
+<path d="M 370 1082.0 L 372 1082.0 L 372 1054.0 L 420 1054.0" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 420 1080 L 390 1080 L 390 1122.0 L 370 1122.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<rect x="420" y="1146" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1146" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="1168" font-size="9.5" fill="#0f172a" text-anchor="middle">60s 未见成功框 → 判上传失败</text>
+<path d="M 370 1182.0 L 372 1182.0 L 372 1154.0 L 420 1154.0" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 860 1163.0 L 900 1163.0" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+<circle cx="908" cy="1163.0" r="4.5" fill="#e11d48"/>
+<text x="918" y="1167.0" font-size="8.5" fill="#e11d48">本票终止</text>
+<rect x="420" y="1196" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1196" width="440" height="34" rx="6" fill="rgba(100,116,139,0.10)" stroke="#64748b" stroke-width="1.2"/>
+<text x="640.0" y="1218" font-size="9.5" fill="#0f172a" text-anchor="middle">明细读不到 → 35s 超时后跳过核对</text>
+<path d="M 370 1232.0 L 372 1232.0 L 372 1204.0 L 420 1204.0" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 420 1230 L 398 1230 L 398 1372.0 L 370 1372.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<rect x="412" y="1268" width="456" height="152" rx="10" fill="none" stroke="#e11d48" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="856" y="1264" font-size="8" fill="#e11d48" text-anchor="end">属于分支流程</text>
+<rect x="420" y="1276" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1276" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="1298" font-size="9.5" fill="#0f172a" text-anchor="middle">明细不符 → Delete All 清空已上传</text>
+<rect x="420" y="1320" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1320" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="1342" font-size="9.5" fill="#0f172a" text-anchor="middle">用票面原 Code 重新粘贴</text>
+<path d="M 640.0 1310 L 640.0 1320" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<rect x="420" y="1364" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1364" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="1386" font-size="9.5" fill="#0f172a" text-anchor="middle">重新 Upload → 回到核对</text>
+<path d="M 640.0 1354 L 640.0 1364" fill="none" stroke="#e11d48" stroke-width="1.1" marker-end="url(#ared)"/>
+<path d="M 420 1398 L 390 1398 L 390 1222.0 L 370 1222.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<path d="M 370 1311 L 372 1311 L 372 1283 L 420 1283" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<rect x="420" y="1496" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1496" width="440" height="34" rx="6" fill="rgba(100,116,139,0.10)" stroke="#64748b" stroke-width="1.2"/>
+<text x="640.0" y="1518" font-size="9.5" fill="#0f172a" text-anchor="middle">附件成功框迟到 → 保存时消费</text>
+<path d="M 370 1532.0 L 372 1532.0 L 372 1504.0 L 420 1504.0" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 420 1530 L 390 1530 L 390 1572.0 L 370 1572.0" fill="none" stroke="#059669" stroke-width="1.1" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<rect x="420" y="1646" width="440" height="34" rx="6" fill="#f8fafc"/>
+<rect x="420" y="1646" width="440" height="34" rx="6" fill="rgba(225,29,72,0.07)" stroke="#e11d48" stroke-width="1.2"/>
+<text x="640.0" y="1668" font-size="9.5" fill="#0f172a" text-anchor="middle">表单没关（SAVE_UNCLEAR）→ 不重试</text>
+<path d="M 370 1682.0 L 372 1682.0 L 372 1654.0 L 420 1654.0" fill="none" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M 860 1663.0 L 900 1663.0" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+<circle cx="908" cy="1663.0" r="4.5" fill="#e11d48"/>
+<text x="918" y="1667.0" font-size="8.5" fill="#e11d48">停整条队列</text>
+<rect x="40" y="96" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="96" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="111" font-size="7.5" fill="#0891b2" font-weight="600">01</text>
+<text x="70" y="111" font-size="9" fill="#1e293b">清理残留窗口（Viewer / Inventory / 表单）</text>
+<text x="70" y="124" font-size="7.5" fill="#64748b">准备</text>
+<rect x="40" y="146" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="146" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="161" font-size="7.5" fill="#0891b2" font-weight="600">02</text>
+<text x="70" y="161" font-size="9" fill="#1e293b">激活 VAT Purchase Register</text>
+<rect x="40" y="196" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="196" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="211" font-size="7.5" fill="#0891b2" font-weight="600">03</text>
+<text x="70" y="211" font-size="9" fill="#1e293b">账套核验：ERP 标题公司 = 配置公司</text>
+<rect x="40" y="246" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="246" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="261" font-size="7.5" fill="#0891b2" font-weight="600">04</text>
+<text x="70" y="261" font-size="9" fill="#1e293b">点 Add New VAT Purchase Bill（950, 957）</text>
+<text x="70" y="274" font-size="7.5" fill="#64748b">开单</text>
+<rect x="40" y="296" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="296" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="311" font-size="7.5" fill="#0891b2" font-weight="600">05</text>
+<text x="70" y="311" font-size="9" fill="#1e293b">等 VAT Purchase Edit Form 出现（上限 90s）</text>
+<rect x="40" y="346" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="346" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="361" font-size="7.5" fill="#0891b2" font-weight="600">06</text>
+<text x="70" y="361" font-size="9" fill="#1e293b">再等 1.5s，扫一次异常框</text>
+<rect x="40" y="396" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="396" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="411" font-size="7.5" fill="#0891b2" font-weight="600">07</text>
+<text x="70" y="411" font-size="9" fill="#1e293b">填 Supplier Invoice No（150, 174）</text>
+<text x="70" y="424" font-size="7.5" fill="#64748b">表头</text>
+<rect x="40" y="446" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="446" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="461" font-size="7.5" fill="#0891b2" font-weight="600">08</text>
+<text x="70" y="461" font-size="9" fill="#1e293b">填 Voucher Date（400, 114）</text>
+<rect x="40" y="496" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="496" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="511" font-size="7.5" fill="#0891b2" font-weight="600">09</text>
+<text x="70" y="511" font-size="9" fill="#1e293b">填 Invoice Date（400, 174）</text>
+<rect x="40" y="546" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="546" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="561" font-size="7.5" fill="#0891b2" font-weight="600">10</text>
+<text x="70" y="561" font-size="9" fill="#1e293b">填 Supply Date（400, 285）</text>
+<rect x="40" y="596" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="596" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="611" font-size="7.5" fill="#0891b2" font-weight="600">11</text>
+<text x="70" y="611" font-size="9" fill="#1e293b">填 Supplier Code：VAT 比对三份台账</text>
+<text x="70" y="624" font-size="7.5" fill="#64748b">供应商</text>
+<rect x="40" y="646" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="646" width="330" height="36" rx="6" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.2"/>
+<text x="50" y="661" font-size="7.5" fill="#2563eb" font-weight="600">12</text>
+<text x="70" y="661" font-size="9" fill="#1e293b">点笔图标（769,110）开 Ledger 窗核对</text>
+<rect x="40" y="696" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="696" width="330" height="36" rx="6" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.2"/>
+<text x="50" y="711" font-size="7.5" fill="#2563eb" font-weight="600">13</text>
+<text x="70" y="711" font-size="9" fill="#1e293b">票面有、台账缺的字段补进去 → Update</text>
+<rect x="40" y="746" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="746" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="761" font-size="7.5" fill="#0891b2" font-weight="600">14</text>
+<text x="70" y="761" font-size="9" fill="#1e293b">切到 Other Details 页签</text>
+<text x="70" y="774" font-size="7.5" fill="#64748b">表头</text>
+<rect x="40" y="796" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="796" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="811" font-size="7.5" fill="#0891b2" font-weight="600">15</text>
+<text x="70" y="811" font-size="9" fill="#1e293b">填 Effective Date（400, 314）</text>
+<rect x="40" y="846" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="846" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="861" font-size="7.5" fill="#0891b2" font-weight="600">16</text>
+<text x="70" y="861" font-size="9" fill="#1e293b">填 Due Date（400, 347）</text>
+<rect x="40" y="896" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="896" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="911" font-size="7.5" fill="#0891b2" font-weight="600">17</text>
+<text x="70" y="911" font-size="9" fill="#1e293b">填 Purchase Account = L00351</text>
+<rect x="40" y="946" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="946" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="961" font-size="7.5" fill="#0891b2" font-weight="600">18</text>
+<text x="70" y="961" font-size="9" fill="#1e293b">填 Cost Center（如 QASSIM-1 IPP CCGT）</text>
+<rect x="40" y="996" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="996" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1011" font-size="7.5" fill="#0891b2" font-weight="600">19</text>
+<text x="70" y="1011" font-size="9" fill="#1e293b">Print → Upload Items from Excel（开 Inventory）</text>
+<text x="70" y="1024" font-size="7.5" fill="#64748b">明细上传</text>
+<rect x="40" y="1046" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1046" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1061" font-size="7.5" fill="#0891b2" font-weight="600">20</text>
+<text x="70" y="1061" font-size="9" fill="#1e293b">选 Stock Group（Material 等）</text>
+<rect x="40" y="1096" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1096" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1111" font-size="7.5" fill="#0891b2" font-weight="600">21</text>
+<text x="70" y="1111" font-size="9" fill="#1e293b">Paste 明细（点 150, 980）</text>
+<rect x="40" y="1146" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1146" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1161" font-size="7.5" fill="#0891b2" font-weight="600">22</text>
+<text x="70" y="1161" font-size="9" fill="#1e293b">Upload Items to VAT Purchase Voucher</text>
+<rect x="40" y="1196" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1196" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1211" font-size="7.5" fill="#0891b2" font-weight="600">23</text>
+<text x="70" y="1211" font-size="9" fill="#1e293b">等「Stock List has been Updated」（≤60s）</text>
+<rect x="40" y="1246" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1246" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1261" font-size="7.5" fill="#0891b2" font-weight="600">24</text>
+<text x="70" y="1261" font-size="9" fill="#1e293b">读回明细：Item Code + Description 两列</text>
+<text x="70" y="1274" font-size="7.5" fill="#64748b">核对</text>
+<rect x="40" y="1296" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1296" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1311" font-size="7.5" fill="#0891b2" font-weight="600">25</text>
+<text x="70" y="1311" font-size="9" fill="#1e293b">行数比对：ERP 行数 = 票面行数</text>
+<rect x="40" y="1346" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1346" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1361" font-size="7.5" fill="#0891b2" font-weight="600">26</text>
+<text x="70" y="1361" font-size="9" fill="#1e293b">描述比对：相似度 ≥ 0.75</text>
+<rect x="40" y="1396" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1396" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1411" font-size="7.5" fill="#0891b2" font-weight="600">27</text>
+<text x="70" y="1411" font-size="9" fill="#1e293b">Attach → Attachments</text>
+<text x="70" y="1424" font-size="7.5" fill="#64748b">附件</text>
+<rect x="40" y="1446" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1446" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1461" font-size="7.5" fill="#0891b2" font-weight="600">28</text>
+<text x="70" y="1461" font-size="9" fill="#1e293b">文件名填入 PDF 全路径</text>
+<rect x="40" y="1496" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1496" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1511" font-size="7.5" fill="#0891b2" font-weight="600">29</text>
+<text x="70" y="1511" font-size="9" fill="#1e293b">Document Viewer → Save Document</text>
+<rect x="40" y="1546" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1546" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1561" font-size="7.5" fill="#0891b2" font-weight="600">30</text>
+<text x="70" y="1561" font-size="9" fill="#1e293b">等「File Attached and Saved」</text>
+<rect x="40" y="1596" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1596" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1611" font-size="7.5" fill="#0891b2" font-weight="600">31</text>
+<text x="70" y="1611" font-size="9" fill="#1e293b">读预分配凭证号（只作指纹）</text>
+<text x="70" y="1624" font-size="7.5" fill="#64748b">保存</text>
+<rect x="40" y="1646" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1646" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1661" font-size="7.5" fill="#0891b2" font-weight="600">32</text>
+<text x="70" y="1661" font-size="9" fill="#1e293b">点 Save &amp; Close</text>
+<rect x="40" y="1696" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1696" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1711" font-size="7.5" fill="#0891b2" font-weight="600">33</text>
+<text x="70" y="1711" font-size="9" fill="#1e293b">等表单窗口消失（＝保存成功）</text>
+<rect x="40" y="1746" width="330" height="36" rx="6" fill="#f8fafc"/>
+<rect x="40" y="1746" width="330" height="36" rx="6" fill="rgba(14,116,144,0.10)" stroke="#0891b2" stroke-width="1.2"/>
+<text x="50" y="1761" font-size="7.5" fill="#0891b2" font-weight="600">34</text>
+<text x="70" y="1761" font-size="9" fill="#1e293b">清场，写 BATCH-RUN.json</text>
+<text x="70" y="1774" font-size="7.5" fill="#64748b">收尾</text>
+<rect x="850" y="1844" width="300" height="66" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<path d="M 865 1860 L 895 1860" stroke="#0891b2" stroke-width="1.4" marker-end="url(#acy)"/>
+<text x="902" y="1863" font-size="8" fill="#1e293b">主流程（34 步）</text>
+<path d="M 865 1876 L 895 1876" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="902" y="1879" font-size="8" fill="#1e293b">进入分支</text>
+<path d="M 1015 1876 L 1045 1876" stroke="#059669" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#agr)"/>
+<text x="1052" y="1879" font-size="8" fill="#1e293b">回到主线</text>
+<circle cx="865" cy="1892" r="4" fill="#e11d48"/>
+<text x="875" y="1895" font-size="8" fill="#1e293b">终止，不回主线</text>
+</svg>

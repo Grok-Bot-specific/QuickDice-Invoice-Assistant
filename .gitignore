@@ -1,0 +1,26 @@
+# 运行环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.work-tmp/
+.experiments/
+build/
+dist/
+*.tmp
+*.log
+
+# 运行数据与产物（真实业务数据，绝不进仓库）
+data/
+output/
+outputs/
+QuickDiceOutput/
+graphify-out/
+QuickDice-AI-Project/docs/phase3/
+
+# 本机配置
+.claude/settings.local.json
+QuickDice-AI-inspect/.claude/
+QuickDice-AI is released/.claude/
+.workbuddy/

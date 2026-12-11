@@ -1,0 +1,13 @@
+{
+  "simulated": true,
+  "notice": "全部为合成测试数据，不是真实发票识别结果。",
+  "invoice_date": "2026-09-15",
+  "target_month": "2026-10",
+  "supplier_name": "DEMO SUPPLIER (SIMULATED)",
+  "purchase_account": "DEMO PURCHASE (SIMULATED)",
+  "cost_center": "DEMO COST CENTER",
+  "items": [
+    {"description": "[模拟商品] DEMO item 1", "uom": 1, "unit_price": "25.50", "unit": "Unit", "quantity": "2", "stock_group": "Goods"},
+    {"description": "[模拟商品] DEMO item 2", "uom": 1, "unit_price": "10.00", "unit": "Packet", "quantity": "3", "stock_group": "Goods"}
+  ]
+}

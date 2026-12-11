@@ -1,0 +1,4 @@
+# Optional research comparison only. python-bidi is LGPL-3.0-or-later.
+# NOT included in the application's default OCR extra/distribution.
+-r requirements-ocr.txt
+python-bidi==0.6.12

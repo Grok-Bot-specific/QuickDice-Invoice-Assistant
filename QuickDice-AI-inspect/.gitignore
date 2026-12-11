@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.work-tmp/
+.pytest_cache/
+data/
+output/
+dist/
+build/
+*.egg-info/
+*.tmp
+*.log
+graphify-out/
+.claude/

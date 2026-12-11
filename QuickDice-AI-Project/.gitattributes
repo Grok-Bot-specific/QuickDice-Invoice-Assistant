@@ -1,0 +1,3 @@
+# cmd.exe requires Windows line endings; keep double-click launchers reliable.
+*.cmd text eol=crlf
+*.bat text eol=crlf

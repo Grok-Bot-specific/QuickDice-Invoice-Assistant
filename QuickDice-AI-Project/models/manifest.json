@@ -1,0 +1,74 @@
+[
+  {
+    "path": "tessdata/eng.traineddata",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata",
+    "license": "Apache-2.0",
+    "upstream": "tesseract-ocr/tessdata_fast",
+    "bytes": 4113088,
+    "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  },
+  {
+    "path": "tessdata/ara.traineddata",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/ara.traineddata",
+    "license": "Apache-2.0",
+    "upstream": "tesseract-ocr/tessdata_fast",
+    "bytes": 1432056,
+    "sha256": "e3206d3dc87fd50c24a0fb9f01838615911d25168f4e64415244b67d2bb3e729"
+  },
+  {
+    "path": "tessdata/osd.traineddata",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/osd.traineddata",
+    "license": "Apache-2.0",
+    "upstream": "tesseract-ocr/tessdata_fast",
+    "bytes": 10562727,
+    "sha256": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff"
+  },
+  {
+    "path": "rapid/ch_PP-OCRv5_det_mobile.onnx",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/det/ch_PP-OCRv5_det_mobile.onnx",
+    "expected_sha256": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+    "license": "Apache-2.0 (PaddleOCR upstream; RapidAI ONNX conversion)",
+    "upstream": "PaddlePaddle/PaddleOCR -> RapidAI/RapidOCR v3.10.0",
+    "bytes": 4819576,
+    "sha256": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae"
+  },
+  {
+    "path": "rapid/en_PP-OCRv5_rec_mobile.onnx",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/rec/en_PP-OCRv5_rec_mobile.onnx",
+    "expected_sha256": "c3461add59bb4323ecba96a492ab75e06dda42467c9e3d0c18db5d1d21924be8",
+    "license": "Apache-2.0 (PaddleOCR upstream; RapidAI ONNX conversion)",
+    "upstream": "PaddlePaddle/PaddleOCR -> RapidAI/RapidOCR v3.10.0",
+    "bytes": 7872351,
+    "sha256": "c3461add59bb4323ecba96a492ab75e06dda42467c9e3d0c18db5d1d21924be8"
+  },
+  {
+    "path": "rapid/arabic_PP-OCRv5_rec_mobile.onnx",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/rec/arabic_PP-OCRv5_rec_mobile.onnx",
+    "expected_sha256": "c1192e632d0baa9146ae5b756a0e635e3dc63c1733737ebfd1629e87144e9295",
+    "license": "Apache-2.0 (PaddleOCR upstream; RapidAI ONNX conversion)",
+    "upstream": "PaddlePaddle/PaddleOCR -> RapidAI/RapidOCR v3.10.0",
+    "bytes": 8023828,
+    "sha256": "c1192e632d0baa9146ae5b756a0e635e3dc63c1733737ebfd1629e87144e9295"
+  },
+  {
+    "path": "LICENSE-tessdata.txt",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/LICENSE",
+    "license": "Apache-2.0",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "LICENSE-PaddleOCR.txt",
+    "url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/main/LICENSE",
+    "license": "Apache-2.0",
+    "bytes": 11376,
+    "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e"
+  },
+  {
+    "path": "LICENSE-RapidOCR.txt",
+    "url": "https://raw.githubusercontent.com/RapidAI/RapidOCR/main/LICENSE",
+    "license": "Apache-2.0",
+    "bytes": 11422,
+    "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+  }
+]

@@ -1,0 +1,27 @@
+.venv/
+.work-tmp/
+.experiments/
+analysis result/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/
+output/
+outputs/
+demo-workspace/
+dist/
+models/**/*.onnx
+models/**/*.traineddata
+models/**/*.partial
+*.bak-*
+# Claude Code 本机配置（含本机解释器路径，不进仓库）
+.claude/settings.local.json
+
+# 运行产物与本机文件（不进仓库）
+docs/phase3/
+graphify-out/
+.workbuddy/
+Screenshots/
+agent-harness/reports/
+*.log
