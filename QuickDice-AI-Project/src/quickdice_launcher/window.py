@@ -107,8 +107,91 @@ class ChooserWindow:
         self.tk.focus_force()
         if getattr(sys, "frozen", False):
             self.tk.after(300, self._shortcut)
+        self.tk.after(500, self.ensure_runtime)
         self.tk.mainloop()
         return 0
+
+    # ------------------------------------------------------------------ 运行环境
+    def has_runtime(self) -> bool:
+        return core.venv_python(self.root).exists()
+
+    def ensure_runtime(self) -> bool:
+        """没有运行环境时问一次要不要下载；已经有了返回 True。"""
+        if self.has_runtime():
+            return True
+        from . import runtime_setup
+
+        try:
+            m = runtime_setup.load_manifest(self.root)
+        except runtime_setup.RuntimeSetupError as exc:
+            self._dialog("缺少运行环境", str(exc), ["知道了"])
+            return False
+        size_mb = m.size / 1024 / 1024
+        text = (f"第一次使用，需要先下载运行环境（约 {size_mb:.0f} MB，只下载一次）。\n"
+                f"下载后放在本文件夹的 runtime 里，不用另外安装 Python。\n\n"
+                f"网速慢时可能要十几分钟；中途断了，下次打开会接着下。")
+        if self._dialog("下载运行环境", text, ["现在下载", "以后再说"]) != "现在下载":
+            self.status.configure(text="还没有运行环境，三个程序暂时打不开。需要时再打开本程序下载。")
+            return False
+        self._install_runtime()
+        return False
+
+    def _install_runtime(self) -> None:
+        from tkinter import ttk
+
+        from . import runtime_setup
+
+        px = self.px
+        self._set_busy(True, "正在准备运行环境…")
+        top = tk.Toplevel(self.tk, bg=BG)
+        top.title("下载运行环境")
+        top.resizable(False, False)
+        top.transient(self.tk)
+        label = tk.Label(top, text="正在连接…", bg=BG, fg=INK, font=(FONT, 10), anchor="w", width=46)
+        label.pack(padx=px(24), pady=(px(20), px(8)), fill="x")
+        bar = ttk.Progressbar(top, length=px(420), mode="determinate", maximum=1000)
+        bar.pack(padx=px(24), pady=(0, px(12)))
+        cancel = threading.Event()
+        tk.Button(top, text="取消", font=(FONT, 10), padx=px(12), command=cancel.set).pack(
+            anchor="e", padx=px(20), pady=(0, px(16)))
+        top.protocol("WM_DELETE_WINDOW", cancel.set)
+        top.update_idletasks()
+        top.geometry(f"+{self.tk.winfo_rootx() + px(20)}+{self.tk.winfo_rooty() + px(60)}")
+        state = {"phase": "download", "done": 0, "total": 1, "result": None}
+        names = {"download": "下载", "verify": "校验", "extract": "解压"}
+
+        def progress(phase: str, done: int, total: int) -> None:
+            state.update(phase=phase, done=done, total=max(total, 1))
+
+        def work() -> None:
+            try:
+                runtime_setup.install(self.root, progress, cancel)
+                state["result"] = ""
+            except runtime_setup.RuntimeSetupError as exc:
+                state["result"] = str(exc)
+            except Exception as exc:  # noqa: BLE001 - 任何错误都要告诉用户
+                state["result"] = f"{type(exc).__name__}: {exc}"
+
+        def poll() -> None:
+            done, total = state["done"], state["total"]
+            if state["phase"] == "download":
+                label.configure(text=f"正在下载：{done / 1048576:.0f} / {total / 1048576:.0f} MB")
+            else:
+                label.configure(text=f"正在{names.get(state['phase'], '')}：{done * 100 // total}%")
+            bar["value"] = done * 1000 // total
+            if state["result"] is None:
+                self.tk.after(300, poll)
+                return
+            top.destroy()
+            self._set_busy(False)
+            if state["result"] == "" and self.has_runtime():
+                self.status.configure(text="运行环境已装好，可以选择要做的事了。")
+            else:
+                self.status.configure(text="运行环境没有装好。")
+                self._dialog("运行环境没有装好", str(state["result"] or "未知原因"), ["知道了"])
+
+        threading.Thread(target=work, daemon=True).start()
+        poll()
 
     def _shortcut(self) -> None:
         if core.ensure_desktop_shortcut(Path(sys.executable).resolve()) and not self.status.cget("text"):
@@ -125,6 +208,8 @@ class ChooserWindow:
         self.tk.update_idletasks()
 
     def choose(self, app: core.AppSpec) -> None:
+        if not self.ensure_runtime():
+            return
         self._set_busy(True, f"正在打开{app.name}程序，请稍候…")
         running = core.find_running()
         if running is not None:

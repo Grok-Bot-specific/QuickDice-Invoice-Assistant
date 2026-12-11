@@ -6,9 +6,9 @@ Windows 本地采购发票助手。流程：发票 PDF → AI 识别 → 预检�
 
 ## 安装
 
-双击 `setup.cmd`，自动建 `.venv` 并安装全部依赖（含 ERP 录入用的 pywinauto / pywin32 / Pillow / OpenCV）。看到 `QuickDice dependencies OK` 即成功。
+不用装 Python：双击套件根目录的 `QuickDice ERP 自动化助手.exe`（或本目录的 `setup.cmd`，它会打开启动器），第一次会自动下载运行环境到 `..\runtime\python`（下载地址和校验值见套件根目录的 `runtime.json`）。
 
-也可以在 PowerShell 里指定解释器：
+开发者想自己建 `.venv`（需要 Python 3.12），在 PowerShell 里运行：
 
 ```powershell
 .\scripts\setup.ps1 -PythonExe 'C:\Path\To\Python312\python.exe'

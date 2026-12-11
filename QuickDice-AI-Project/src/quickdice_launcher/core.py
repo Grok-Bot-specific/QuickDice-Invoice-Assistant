@@ -55,7 +55,7 @@ def local_runtime() -> Path:
 
 
 def venv_python(root: Path, windowed: bool = True) -> Path:
-    """三个程序用的 Python：环境变量 QUICKDICE_PYTHON > 本机运行环境 > 录票项目的 .venv。
+    """三个程序用的 Python：环境变量 QUICKDICE_PYTHON > 套件自带 runtime\\python > 本机运行环境 > 录票项目的 .venv。
 
     2026-12-02 实测：E 盘（USB 机械盘）故障时，从 E 盘 .venv 启动检票 17 分钟都建不出主窗口，
     同一份代码换 C 盘运行环境 20 秒建好。本机运行环境不存在时自动用 .venv，不写死盘符。
@@ -66,6 +66,12 @@ def venv_python(root: Path, windowed: bool = True) -> Path:
         p = Path(override)
         alt = p.with_name(exe)
         return alt if alt.exists() else p
+    # 随套件下载的运行环境（<套件根>\runtime\python）：下载即用，不需要装 Python
+    from .runtime_setup import runtime_python
+
+    bundled = runtime_python(root, windowed=windowed)
+    if bundled.exists():
+        return bundled
     local = local_runtime() / "Scripts" / exe
     if local.exists():
         return local
@@ -84,7 +90,7 @@ def missing_parts(root: Path, app: AppSpec) -> list[str]:
     """启动前检查：缺什么就用中文列出来。"""
     problems: list[str] = []
     if not venv_python(root).exists():
-        problems.append(f"找不到 Python 环境：{venv_python(root)}")
+        problems.append("还没有运行环境。请在启动器里点「下载运行环境」，或双击录票文件夹里的 setup.cmd。")
     proj = app.project_dir(root)
     if not proj.is_dir():
         problems.append(f"找不到项目文件夹：{proj}")

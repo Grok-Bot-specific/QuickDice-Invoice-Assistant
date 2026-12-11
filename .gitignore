@@ -24,3 +24,6 @@ QuickDice-AI-Project/docs/phase3/
 QuickDice-AI-inspect/.claude/
 QuickDice-AI is released/.claude/
 .workbuddy/
+
+# 运行环境（体积大，走 GitHub Releases 下载，不进仓库）
+runtime/

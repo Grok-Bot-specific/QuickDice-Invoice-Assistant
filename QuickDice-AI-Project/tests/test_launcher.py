@@ -47,7 +47,7 @@ def test_missing_parts_ok_and_missing(tmp_path):
     empty = tmp_path / "empty"
     empty.mkdir()
     problems = core.missing_parts(empty, core.APPS[1])
-    assert any("Python 环境" in p for p in problems)
+    assert any("运行环境" in p for p in problems)
     assert any("项目文件夹" in p for p in problems)
 
 
@@ -103,6 +103,13 @@ def test_local_runtime_preferred_then_project_venv(tmp_path, monkeypatch):
     local.parent.mkdir(parents=True)
     local.write_bytes(b"")
     assert core.venv_python(root) == local
+    # 套件自带的 runtime\python 比本机运行环境和 .venv 都优先
+    bundled = root / "runtime" / "python"
+    bundled.mkdir(parents=True)
+    (bundled / "pythonw.exe").write_bytes(b"")
+    (bundled / "python.exe").write_bytes(b"")
+    assert core.venv_python(root) == bundled / "pythonw.exe"
+    assert core.venv_python(root, windowed=False) == bundled / "python.exe"
     monkeypatch.setenv("QUICKDICE_PYTHON", str(tmp_path / "x" / "python.exe"))
     assert core.venv_python(root) == tmp_path / "x" / "python.exe"
 

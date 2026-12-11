@@ -1096,7 +1096,9 @@ class MainWindow(FastExportMixin,WorkflowMixin,ModernPagesMixin, QMainWindow):
         # （2026-11-20 用户截图反馈的 toast）。
         root = Path(__file__).resolve().parents[3]
         script = root / "scripts" / "launch_gui.pyw"
-        exe = root / ".venv" / "Scripts" / "pythonw.exe"
+        # 用当前正在运行的 Python 重启：.venv 和套件自带的 runtime\python 都适用，不写死 .venv
+        import sys
+        exe = Path(sys.executable).with_name("pythonw.exe")
         if not script.is_file() or not exe.is_file():
             if getattr(self, "toast", None) is not None:
                 self.toast.notify("找不到启动脚本，无法重启", "error")

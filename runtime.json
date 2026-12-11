@@ -1,0 +1,9 @@
+{
+  "version": "py312-v1",
+  "python": "3.12.14",
+  "file": "QuickDice-runtime-py312-win64-v1.zip",
+  "url": "https://github.com/Grok-Bot-specific/QuickDice-Invoice-Assistant/releases/download/runtime-py312-v1/QuickDice-runtime-py312-win64-v1.zip",
+  "size": 373240065,
+  "sha256": "a3e7dfba1b3a2ed331d57810ba5c40d883068720f21e9ae597c3e7d14d932b29",
+  "note": "运行环境：Python 3.12 + 三个程序的全部依赖。启动器第一次打开时自动下载、校验并解压到 runtime\\python。"
+}

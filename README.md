@@ -13,9 +13,13 @@
 
 ## 快速开始
 
-1. 装 Python 3.12+（64 位）。
-2. 双击 `QuickDice-AI-Project\setup.cmd` 安装依赖（三个程序共用这个 `.venv`）。
-3. 双击 `QuickDice ERP 自动化助手.exe`，选要打开的程序。
+不用装 Python。
+
+1. 下载源码（Code → Download ZIP）并解压。
+2. 双击 `QuickDice ERP 自动化助手.exe`。第一次会提示下载运行环境，点「现在下载」：它会自动从本仓库的 [Releases](../../releases) 下载运行包（约 360 MB，只下一次，支持断点续传），校验后解压到 `runtime\python`。
+3. 装好后选要打开的程序。
+
+运行包的地址、大小和 SHA256 记在 `runtime.json` 里。也可以手动从 Releases 下载 zip，解压到套件根目录，得到 `runtime\python\python.exe`。
 
 详细步骤、首次配置和使用规矩见 [使用说明.md](使用说明.md)。
 
@@ -30,7 +34,7 @@
 ```powershell
 cd QuickDice-AI-Project
 $env:PYTHONPATH = "$PWD\src"
-.\.venv\Scripts\python.exe -m pytest -q
+..\runtime\python\python.exe -m pytest -q
 ```
 
-检票、发布项目同样在各自目录下设 `PYTHONPATH=src` 后用录票项目的 `.venv` 跑测试。ERP 操作的实测规则见 `QuickDice-AI-Project/docs/HARD-RULES.md`。
+检票、发布项目同样在各自目录下设 `PYTHONPATH=src` 后用 `runtime\python` 跑测试。想自己建开发环境，可在录票目录运行 `scripts\setup.ps1`（需要 Python 3.12，会建 `.venv`；`.venv` 和 `runtime\python` 都在时，程序优先用 `runtime\python`）。ERP 操作的实测规则见 `QuickDice-AI-Project/docs/HARD-RULES.md`。
